@@ -1,4 +1,4 @@
-# Welcome to the FRC_Lil_timmy wiki!
+# FRC team: Lil' Timmy's Big Team
 
 Cameron I have no idea what to put on this page yet...
 
